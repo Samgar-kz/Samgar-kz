@@ -8,19 +8,19 @@ Based in Florida, USA · **open to software engineering roles in Canada**.
 
 ## Featured projects
 
-| Project | What it shows | Stack |
+| Project | Engineering question | Answer |
 | --- | --- | --- |
-| [**FinTrack**](https://github.com/Samgar-kz/FinTrack) | Personal finance platform: multi-currency accounts, transfers, budgets and reports. Rich domain model, optimistic concurrency on balances, rotating refresh tokens, integration tests against real PostgreSQL. | .NET 10 · ASP.NET Core · EF Core · PostgreSQL · Vue 3 · TypeScript · Docker |
-| [**DocumentFlow**](https://github.com/Samgar-kz/DocumentFlow) | Document approval platform: sequential approval workflows, versioned files with SHA-256 hashes, an append-only audit trail and notifications driven by domain events. | .NET 10 · ASP.NET Core · EF Core · PostgreSQL · Vue 3 · Docker |
-| [**TaskFlow**](https://github.com/Samgar-kz/TaskFlow) | Real-time Kanban: drag-and-drop boards with WIP limits; every change is pushed to teammates over SignalR with a Redis backplane. | .NET 10 · SignalR · Redis · PostgreSQL · Vue 3 · Docker |
+| [**DocumentFlow**](https://github.com/Samgar-kz/DocumentFlow): document approvals with an append-only audit trail | What happens when two approval requests for the same step arrive at the same moment? | [Simultaneous approval requests](https://github.com/Samgar-kz/DocumentFlow#simultaneous-approval-requests) |
+| [**FinTrack**](https://github.com/Samgar-kz/FinTrack): personal finance with multi-currency accounts, budgets and reports | How do you total a month that has CAD and USD budgets without inventing an exchange rate? | [CAD and USD budgets in one month](https://github.com/Samgar-kz/FinTrack#correctness-example-cad-and-usd-budgets-in-one-month) |
+| [**TaskFlow**](https://github.com/Samgar-kz/TaskFlow): real-time Kanban boards over SignalR | What happens when two teammates drag cards into the last free slot of a WIP-limited column at once? | [Two teammates, one free slot](https://github.com/Samgar-kz/TaskFlow#two-teammates-one-free-slot) |
 
 All three follow the same engineering standards: layered architecture (Domain / Application / Infrastructure / API),
 automated unit and integration tests (xUnit, Testcontainers, Vitest), Docker Compose for one-command setup and
-GitHub Actions CI.
+GitHub Actions CI. They share one stack (.NET 10, ASP.NET Core, EF Core, PostgreSQL, Vue 3 with TypeScript, Docker);
+TaskFlow adds SignalR and Redis.
 
 Also on my GitHub: [agentprobe](https://github.com/Samgar-kz/agentprobe) — a Python harness for evaluating LLM-agent defences
 against indirect prompt injection.
-(FastAPI, Next.js, PostgreSQL).
 
 ## Experience
 
